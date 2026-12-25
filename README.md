@@ -1,5 +1,10 @@
-# Discord Badges
+<div align="center">
+  <picture><source media="(max-width: 600px)" srcset="assets/readme/banner-mobile.svg"><img src="assets/readme/banner.svg" alt="Discord Badges: Les badges de profil Discord" width="100%"></picture>
+</div>
 
-Projet consacré aux badges de profil Discord.
+<br>
 
-> **État du dépôt** · La branche principale contient uniquement cette présentation. Aucun programme à installer ou à exécuter n’y est publié.
+<p align="center">
+  <b>Pas encore de code ici.</b><br>
+  Ce dépôt contient seulement cette présentation, il n’y a rien à installer.
+</p>
